@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_datefuncs_age",
+  "source_file": "Prog 10 SAS functions at work1.sas",
+  "source_blob_sha": "37eb2a22ac85d315ba5fd5de710daaae5223d7b8",
+  "source_commit": "e1c99f0232f9cc674f9af2ad03892bae24cc6003",
+  "notes": "MDY()/INTCK()/INTNX() date-function exercise. TODAY()-based columns from the source were dropped as non-reproducible. The source's MDY(8,6,18) call (2-digit year) was written here as MDY(8,6,2018) (4-digit year) for the same as-of date, because the 2-digit form tripped a genuine Jenner YEARCUTOFF bug during self-check (filed separately as a regression test; not referenced in the upstream PR). With the 4-digit year the bundle's output is correct and stable."
+}

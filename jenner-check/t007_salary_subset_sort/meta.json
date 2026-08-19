@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_salary_subset_sort",
+  "source_file": "Prog 9 Conditional Data selection and manipulation1.sas",
+  "source_blob_sha": "b066c5dd10068790a48b274f910e0c67665d7dac",
+  "source_commit": "e1c99f0232f9cc674f9af2ad03892bae24cc6003",
+  "notes": "Subsetting IF, case-insensitive prefix matching with UPCASE()/IN:, PROC SORT (ascending then descending BY), and PROC FREQ over a salary/rank roster. The source read this from an INFILE against a hardcoded classroom UNC path ('\\\\Client\\C:\\...\\salary.dat'); the same column shape (sex, rank, year, degree, degree-year, salary) is supplied inline via DATALINES here so the bundle is self-contained. Subsetting/sort/freq logic unchanged from source."
+}

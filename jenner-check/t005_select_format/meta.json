@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_select_format",
+  "source_file": "Prog 10 SAS functions at work1.sas",
+  "source_blob_sha": "37eb2a22ac85d315ba5fd5de710daaae5223d7b8",
+  "source_commit": "e1c99f0232f9cc674f9af2ad03892bae24cc6003",
+  "notes": "SELECT/WHEN grade branching followed by a custom PROC FORMAT value range applied via PUT(); DATALINES and logic unchanged from source, self-contained."
+}

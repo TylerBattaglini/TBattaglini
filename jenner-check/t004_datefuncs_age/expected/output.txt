@@ -1,0 +1,12 @@
+
+  Obs   name    dob          birthday  age2
+-----  -----  -----  ----------------  ----
+    1  Cody   -3359  October 21, 1950    67
+    2  Smith   2214  January 23, 1966    52
+    3  Ymith   2426   August 23, 1966    51
+
+                               Quarters/days/months/weeks between 15JUL2002 and 31DEC2003
+
+  Obs  num_qtr  num_DAYS  num_MO  num_WK   date3rd
+    1        5       534      17      76  07/02/06
+

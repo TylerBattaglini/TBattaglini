@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_grade_ifthen",
+  "source_file": "Prog8 SAS Functions intro and Missing Values issues1.sas",
+  "source_blob_sha": "8e767d26a5ef2ce7ee2f4663e7c35fc8e34ff9f8",
+  "source_commit": "e1c99f0232f9cc674f9af2ad03892bae24cc6003",
+  "notes": "Nested IF-THEN/ELSE grade categorization comparing SUM() (skips missing exam scores) against '+' (propagates missing); DATALINES and logic unchanged from source, self-contained."
+}

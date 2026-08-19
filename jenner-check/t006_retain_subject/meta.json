@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_retain_subject",
+  "source_file": "Prog 10 SAS functions at work1.sas",
+  "source_blob_sha": "37eb2a22ac85d315ba5fd5de710daaae5223d7b8",
+  "source_commit": "e1c99f0232f9cc674f9af2ad03892bae24cc6003",
+  "notes": "Contrasts an incorrect running counter (reset to missing each DATA step iteration) with a correct RETAIN-based counter; DATALINES and logic unchanged from source, self-contained."
+}
