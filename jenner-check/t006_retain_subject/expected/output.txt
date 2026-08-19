@@ -1,0 +1,14 @@
+                                           Subject was created in a wrong way
+
+  Obs  exam1  exam2  subject
+    1     65     80        .
+    2     90     75        .
+    3     88     91        .
+
+                                          Subject was created in a correct way
+
+  Obs  subject  exam1  exam2
+    1        1     65     80
+    2        2     90     75
+    3        3     88     91
+

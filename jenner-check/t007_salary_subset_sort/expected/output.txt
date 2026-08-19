@@ -1,0 +1,79 @@
+                                                   The FREQ Procedure
+
+                                    Cumulative    Cumulative
+sex       Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+female            5     50.00            5        50.00
+male              5     50.00           10       100.00
+
+  Obs     sex         rk  yr   dg  yd  salary
+-----  ------  ---------  --  ---  --  ------
+    1  female  assistant   2  phd   1   41500
+    2  female  associate   6  phd   4   50800
+    3  female  full       12  phd  10   69500
+    4  female  full       20  phd  18   75200
+    5  female  assistant   3  phd   2   42800
+
+                                                   The FREQ Procedure
+
+                                       Cumulative    Cumulative
+rk           Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------
+assistant            4     40.00            4        40.00
+associate            3     30.00            7        70.00
+full                 3     30.00           10       100.00
+
+  Obs     sex         rk  yr   dg  yd  salary
+-----  ------  ---------  --  ---  --  ------
+rk=assistant
+
+  Obs     sex         rk  yr   dg  yd  salary  
+    1  male    assistant   1  phd   0   40500
+    2  female  assistant   2  phd   1   41500
+    3  male    assistant   3  phd   1   42000
+    4  female  assistant   3  phd   2   42800
+
+rk=associate
+
+  Obs     sex         rk  yr   dg  yd  salary  
+    1  male    associate   4  phd   2   49900
+    2  female  associate   6  phd   4   50800
+    3  male    associate   7  phd   5   51200
+
+rk=full
+
+  Obs     sex         rk  yr   dg  yd  salary  
+    1  female  full       12  phd  10   69500
+    2  male    full       15  phd  12   71000
+    3  female  full       20  phd  18   75200
+
+  Obs     sex         rk  yr   dg  yd  salary
+-----  ------  ---------  --  ---  --  ------
+rk=assistant
+
+  Obs     sex         rk  yr   dg  yd  salary  
+    1  female  assistant   3  phd   2   42800
+    2  male    assistant   3  phd   1   42000
+    3  female  assistant   2  phd   1   41500
+    4  male    assistant   1  phd   0   40500
+
+rk=associate
+
+  Obs     sex         rk  yr   dg  yd  salary  
+    1  male    associate   7  phd   5   51200
+    2  female  associate   6  phd   4   50800
+    3  male    associate   4  phd   2   49900
+
+rk=full
+
+  Obs     sex         rk  yr   dg  yd  salary  
+    1  female  full       20  phd  18   75200
+    2  male    full       15  phd  12   71000
+    3  female  full       12  phd  10   69500
+
+  Obs     sex    rk  yr   dg  yd  salary
+-----  ------  ----  --  ---  --  ------
+    1  female  full  20  phd  18   75200
+    2  male    full  15  phd  12   71000
+    3  female  full  12  phd  10   69500
+

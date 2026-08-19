@@ -1,0 +1,25 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA incorrect
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 3 rows from DATALINES.
+NOTE: Wrote incorrect (3 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=incorrect
+
+NOTE: PROC PRINT completed: 3 observations printed, 3 variables
+NOTE: DATA correct
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 3 rows from DATALINES.
+NOTE: Wrote correct (3 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=correct
+
+NOTE: PROC PRINT completed: 3 observations printed, 3 variables

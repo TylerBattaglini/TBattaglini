@@ -1,0 +1,35 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA grade
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: Read 2 rows from DATALINES.
+NOTE: Wrote grade (2 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA final
+
+
+NOTE: Read 2 rows from grade.
+NOTE: Wrote final (2 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=final
+
+NOTE: PROC PRINT completed: 2 observations printed, 6 variables
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT scorefmt defined (4 ranges).
+NOTE: DATA scored
+
+
+NOTE: Read 2 rows from final.
+NOTE: Wrote scored (2 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=scored
+
+NOTE: PROC PRINT completed: 2 observations printed, 7 variables

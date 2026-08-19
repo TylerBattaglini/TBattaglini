@@ -1,0 +1,9 @@
+                                           My collection of used sports cars
+
+  Obs     model  year   make  seat   status
+    1  Corvette  1955  Chevy     2  classic
+    2  Mustang   1966  Ford      4  classic
+    3  Miata     2002  Mazda     2
+    4  Camaro    1990  Chevy     4
+    5  Pinto        .  Ford      3
+

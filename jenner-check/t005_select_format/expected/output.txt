@@ -1,0 +1,11 @@
+
+  Obs  subject  gender  exam1  exam2  final  grade
+-----  -------  ------  -----  -----  -----  -----
+    1       10  M          80     84     82  B
+    2        4  F          90     86     88  A
+
+  Obs  subject  gender  exam1  exam2  final  grade  letter
+-----  -------  ------  -----  -----  -----  -----  ------
+    1       10  M          80     84     82  B      B
+    2        4  F          90     86     88  A      A
+
